@@ -1,0 +1,8 @@
+<resources>
+    <color name="roxo_principal">#9341D1</color>
+    <color name="roxo_claro">#F3E8FC</color>
+    <color name="branco">#FFFFFF</color>
+    <color name="fundo">#FAF7FC</color>
+    <color name="texto_principal">#29232E</color>
+    <color name="texto_secundario">#756B7D</color>
+</resources>
