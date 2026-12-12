@@ -40,10 +40,7 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
 
-        <service
-            android:name=".AudioService"
-            android:exported="false"
-            android:foregroundServiceType="mediaPlayback" />
+
     </application>
 
 </manifest>
