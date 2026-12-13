@@ -5,7 +5,7 @@ Aplicativo Android desenvolvido em Java para reprodução de aulas em áudio.
 ## Sobre o projeto
 
 O PlayAulas é um aplicativo que permite ao usuário escolher uma aula e reproduzir seu conteúdo em áudio, oferecendo controles simples para gerenciar a reprodução. \
-[Assistir a demonstração](COLE_AQUI_O_LINK_DO_YOUTUBE)
+[Assistir a demonstração](https://www.youtube.com/watch?v=TfluBzgGpE0)
 
 ## Funcionalidades
 
